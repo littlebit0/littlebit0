@@ -24,9 +24,9 @@
 <img align="top" src="assets/p/050.svg" width="100%" alt="gh stats --user littlebit0">
 <img align="top" src="assets/p/051.svg" width="100%" alt="commits 2,670">
 <img align="top" src="assets/p/052.svg" width="100%" alt="issues 1,045">
-<img align="top" src="assets/p/053.svg" width="100%" alt="pull requests 833">
+<img align="top" src="assets/p/053.svg" width="100%" alt="pull requests 859">
 <img align="top" src="assets/p/054.svg" width="100%" alt="stars 8">
-<img align="top" src="assets/p/055.svg" width="100%" alt="contributions 4,383  (1y)">
+<img align="top" src="assets/p/055.svg" width="100%" alt="contributions 4,409  (1y)">
 <img align="top" src="assets/p/056.svg" width="100%" alt="gh repo list --by-language">
 <img align="top" src="assets/p/057.svg" width="100%" alt="Python 3 repos  38%">
 <img align="top" src="assets/p/058.svg" width="100%" alt="C 2 repos  25%">
